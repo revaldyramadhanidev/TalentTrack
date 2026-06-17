@@ -25,6 +25,7 @@ $total_diproses = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM lamaran WHE
 <html lang="id">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TalentTrack | Data Lamaran</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">

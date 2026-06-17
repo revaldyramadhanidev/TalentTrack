@@ -199,6 +199,97 @@ footer{
     padding:30px;
 }
 
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding-top: 120px;
+        padding-bottom: 50px;
+    }
+
+    .hero-title {
+        font-size: 46px;
+        line-height: 1.12;
+    }
+
+    .hero-desc {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .badge-custom {
+        font-size: 13px;
+        padding: 9px 14px;
+    }
+
+    .dashboard-card {
+        margin-top: 35px;
+        padding: 26px;
+        border-radius: 24px;
+    }
+
+    .stat-box {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .stat-box h4 {
+        font-size: 16px;
+    }
+
+    .stat-box h2 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 36px;
+    }
+
+    .section-title p {
+        font-size: 16px;
+    }
+
+    .feature-card {
+        padding: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-desc {
+        font-size: 16px;
+    }
+
+    .btn-lg {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .dashboard-card h2 {
+        font-size: 26px;
+    }
+
+    .stat-box {
+        min-height: 120px;
+    }
+}
+
 </style>
 
 </head>
